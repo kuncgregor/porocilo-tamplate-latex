@@ -1,0 +1,57 @@
+# .gitignore za LaTeX projekt
+
+# vmesne/kompilacijske datoteke
+*.aux
+*.lof
+*.log
+*.lot
+*.fls
+*.out
+*.toc
+*.fmt
+*.fot
+*.cb
+*.dvi
+*.nav
+*.snm
+*.vrb
+*.run.xml
+*.bcf
+
+# bibtex/biber
+*.bbl
+*.blg
+
+# latexmk in sincronizacijske datoteke
+*.fdb_latexmk
+*.synctex.gz
+*.synctex(busy)
+
+# Minted cache
+_minted-*/
+
+# generirane izhodne datoteke (če jih želiš v repozitoriju, odstrani vrstice)
+
+*.ps
+*.eps
+
+# mape zgradbe/izhoda
+build/
+dist/
+out/
+
+# začasne/backup datoteke urejevalnikov
+*~
+.#*
+.*.swp
+*.swo
+*.swn
+*.orig
+
+# sistemske datoteke
+.DS_Store
+Thumbs.db
+
+# IDE/uredniške mape (odkomentiraj po potrebi)
+# .vscode/
+# .idea/
